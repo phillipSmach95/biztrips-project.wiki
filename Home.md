@@ -16,10 +16,15 @@ soll die Applikation umgesetzt werden:
 ## Use Cases
 
 1. ein Benutzer soll einen Bussness-Tripp erfassen, bearbeiten und löschen können
-    1. dsahkd
-    1. dsdas
-        1. dskalö
+    1. die informationen werden über ein formular erstellt und bearbeitet
+    1. beim löschen des tripps werden auch die dazugehörigen meetings mit gelöscht
+        1. löschen im formular möglich
+        1. löschen in der übersicht
 1. auf einem Bussness-tripp sollen die anstehenden meetings erfasst werden können
+    1. in einem trip können meetings über ein formular erstellt, bearbeitet und gelöscht werden.
+        1. weiterleitung zum formular ist im bissness Trip
+        1. ein meeting kann auch erstellt werden und dann einem bestehendem trip zugewiesen werden.
 
 1. der benutzer soll alle ausstehenden und vergangenen Bussness-Trips einsehen können
+    1. 
 
