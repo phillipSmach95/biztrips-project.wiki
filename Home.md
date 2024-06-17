@@ -23,8 +23,9 @@ soll die Applikation umgesetzt werden:
 1. auf einem Bussness-tripp sollen die anstehenden meetings erfasst werden können
     1. in einem trip können meetings über ein formular erstellt, bearbeitet und gelöscht werden.
         1. weiterleitung zum formular ist im bissness Trip
-        1. ein meeting kann auch erstellt werden und dann einem bestehendem trip zugewiesen werden.
+        1. ein meeting kann auch erstellt werden und dann einem bestehendem Trip zugewiesen werden.
 
 1. der benutzer soll alle ausstehenden und vergangenen Bussness-Trips einsehen können
-    1. 
+    1. tabelle mit vergangenen Bussness-Trips zur einsicht
+    1. Tabelle mit beforstehenden Bussness-Trips und wenn nötig auch bearbeiten
 
