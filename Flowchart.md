@@ -55,4 +55,18 @@ flowchart TB
     end
    
 ```
+## Mitarbeiter 
+```mermaid
+
+flowchart TD
+    A[mitarbeiter einsehen] -->|erfassen| B[formular befüllen]
+    A --> |Anpassen| c[form anpassen]
+    A --> |löschen| d[Löschen button klicken]
+    B --> E[mitarbeiter in DB speichern]
+    c --> f[mitarbeiter in DB Updaten]
+    d --> g[mitarbeiter aus DB löschen inkl. alle refferencen]
+
+
+```
+
 
