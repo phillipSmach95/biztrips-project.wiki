@@ -1,5 +1,5 @@
 # Gennerell
-
+---
 ```mermaid
 
 flowchart LR
@@ -21,29 +21,9 @@ flowchart LR
     H(end)
 
 ```
-# CRUD
-
-## Trip
-
-```mermaid
-
-flowchart LR
-    subgraph ide1 [trip]
-    direction TB
-    a[Trip besteht] --> |ja| b{trip bearbeiten}
-    b --> |bearbeiten| e[formular bearbeiten]
-    e --> h[die daten in DB überschreiben]
-    b --> |löschen| f[auf löschen button Clicken]
-    f --> g[gesamter Trip in db <br> inklusive rev. meetings löschen]
-    a -->|nein| c
-    c[neuen trip erfassen] -->|formular ausfüllen| d(Trip auf DB erfassen) 
-    d --> z[ende]
-    g --> z
-    h --> z
-    end
-
-```
-## Trip
+# Ablauf
+---
+## Trip und Meeting
 
 ```mermaid
 
@@ -75,7 +55,6 @@ flowchart TB
     n --> z
     p --> z
     end
-
    
 ```
 
