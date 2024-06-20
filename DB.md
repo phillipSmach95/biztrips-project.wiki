@@ -14,7 +14,8 @@ interface Trips  {
 interface Meeting {
           id: int,
           title: string,
-          description: string
+          description: string,
+          tripId: int
         }
     
 interface Employee
