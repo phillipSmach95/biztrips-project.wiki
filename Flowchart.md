@@ -1,5 +1,4 @@
 # Gennerell
----
 ```mermaid
 
 flowchart LR
@@ -22,7 +21,6 @@ flowchart LR
 
 ```
 # Ablauf
----
 ## Trip und Meeting
 
 ```mermaid

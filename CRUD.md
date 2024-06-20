@@ -1,5 +1,4 @@
 # CRUD
----
 ## Trip
 
 ```mermaid

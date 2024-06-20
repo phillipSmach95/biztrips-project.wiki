@@ -1,5 +1,4 @@
 # Datenbank aufbau
----
 
 ```ts
 
