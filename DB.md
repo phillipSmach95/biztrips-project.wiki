@@ -7,9 +7,9 @@ interface Trips  {
       title: string,
       description: string,
       startTrip: int[],
-      "endTrip": int[],
-      "paticipants": int[],
-      "meetings": Meeting[],
+      endTrip: int[],
+      paticipants: int[],
+      meetings: int[],
       }
 interface Meeting {
           id: int,
