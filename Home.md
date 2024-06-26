@@ -1,13 +1,3 @@
-.
-+-- sub-directory
-|   +-- Layout.md    (title: Layout)
-|   +-- Flowchart.md    (title: Flowchart)
-|   +-- State-Diagram.md    (title: State Diagram)
-|   +-- CRUD.md         (title: CRUD)
-|   +-- sub-directory
-|   |   +-- Postman-CRUD-Tests.md (title: Create)
-+-- Home.md        (title: Home)
-
 # Auftrag
 
 Ausgehend von der Ausgangslage der biztrips Applikation und den Daten mit dem JSON server auf Port 3001
