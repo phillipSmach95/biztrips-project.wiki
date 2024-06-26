@@ -1,4 +1,12 @@
-Welcome to the biztrips-project wiki!
+.
++-- sub-directory
+|   +-- Layout.md    (title: Layout)
+|   +-- Flowchart.md    (title: Flowchart)
+|   +-- State-Diagram.md    (title: State Diagram)
+|   +-- CRUD.md         (title: CRUD)
+|   +-- sub-directory
+|   |   +-- Postman-CRUD-Tests.md (title: Create)
++-- Home.md        (title: Home)
 
 # Auftrag
 
