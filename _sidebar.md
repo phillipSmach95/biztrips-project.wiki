@@ -1,6 +1,6 @@
 ### :book: Biztrip Wiki
 
-* [Home](Home.md)
+* [Home]Home.md
 * [Layout](Layout.md)
 * [Flowchart](Flowchart.md)
 * [Database](DB.md)
