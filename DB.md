@@ -1,7 +1,7 @@
 # Datenbank aufbau
 
 ```ts
-interface Trips {
+interface Trip {
   id: int;
   title: string;
   description: string;
